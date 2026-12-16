@@ -44,8 +44,8 @@ data AQ_weather_valid_pred4;
 	c3=cos(2*pi*3*_n_/365);
 	s4=sin(2*pi*4*_n_/365);
 	c4=cos(2*pi*4*_n_/365);
-	s5=sin(2*pi*4*_n_/365);
-	c5=cos(2*pi*4*_n_/365);
+	s5=sin(2*pi*5*_n_/365);
+	c5=cos(2*pi*5*_n_/365);
 run;
 
 
@@ -122,8 +122,8 @@ data AQ_weather_test_pred4;
 	c3=cos(2*pi*3*_n_/365);
 	s4=sin(2*pi*4*_n_/365);
 	c4=cos(2*pi*4*_n_/365);
-	s5=sin(2*pi*4*_n_/365);
-	c5=cos(2*pi*4*_n_/365);
+	s5=sin(2*pi*5*_n_/365);
+	c5=cos(2*pi*5*_n_/365);
 run;
 
 
@@ -199,8 +199,8 @@ data AQ_weather_final_pred4;
 	c3=cos(2*pi*3*_n_/365);
 	s4=sin(2*pi*4*_n_/365);
 	c4=cos(2*pi*4*_n_/365);
-	s5=sin(2*pi*4*_n_/365);
-	c5=cos(2*pi*4*_n_/365);
+	s5=sin(2*pi*5*_n_/365);
+	c5=cos(2*pi*5*_n_/365);
 run;
 
 
